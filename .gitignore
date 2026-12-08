@@ -23,3 +23,6 @@ data/external/*
 
 # IDE
 .vscode/
+
+# Research paper PDFs
+papers/pdf/*.pdf
