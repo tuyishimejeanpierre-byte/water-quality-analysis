@@ -13,11 +13,13 @@ venv/
 # Environment variables
 .env
 
-# Local data
+# Ignore local datasets by default
 data/raw/*
 data/processed/*
 data/external/*
 
+# Include the Winam Gulf dataset
+!data/raw/931936_v1_Winam_Gulf_metagenomic_time_series.csv
 # Keep directory structure
 !.gitkeep
 
